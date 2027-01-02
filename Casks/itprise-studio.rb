@@ -1,6 +1,6 @@
 cask "itprise-studio" do
-  version "26.12.2608"
-  sha256 "315884213d2cc774ca5cb1b18d1e49f133d24e44677f6a3496bd59ebcf72b09b"
+  version "26.12.2609"
+  sha256 "d20abad11269b9fa75f57abbf8f449b47c7734006b6df0fb7174a07453c6e18e"
 
   url "https://github.com/itprise/homebrew-tap/releases/download/v#{version}/Studio_#{version}_aarch64.dmg"
   name "ITPrise Studio"
